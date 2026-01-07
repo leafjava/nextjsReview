@@ -25,6 +25,8 @@ import {
   SearchIcon,
   Logo,
 } from "@/components/icons";
+import SignIn from "./sign-in";
+import UserInfo from './user-info'
 
 export const Navbar = () => {
   const searchInput = (
@@ -93,7 +95,7 @@ export const Navbar = () => {
         </NavbarItem>
         <NavbarItem className="hidden lg:flex">{searchInput}</NavbarItem>
         <NavbarItem className="hidden md:flex">
-          <Button
+          {/* <Button
             isExternal
             as={Link}
             className="text-sm font-normal text-default-600 bg-default-100"
@@ -102,7 +104,9 @@ export const Navbar = () => {
             variant="flat"
           >
             Sponsor
-          </Button>
+          </Button> */}
+          <SignIn/>
+          <UserInfo/>
         </NavbarItem>
       </NavbarContent>
 
